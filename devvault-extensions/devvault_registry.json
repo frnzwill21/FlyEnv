@@ -1,0 +1,46 @@
+{
+  "vault_root": "D:\\Z-Fold\\Dev",
+  "upstream": "https://github.com/xpf0000/FlyEnv",
+  "custom_modules": [
+    {
+      "id": "flutter",
+      "name": "Flutter & Dart SDK",
+      "env_var": "FLUTTER_HOME",
+      "default_path": "D:\\Z-Fold\\Dev\\Flutter",
+      "bin_rel": "bin",
+      "check_cmd": "flutter --version"
+    },
+    {
+      "id": "android-sdk",
+      "name": "Android SDK & Platform Tools (ADB)",
+      "env_var": "ANDROID_HOME",
+      "default_path": "D:\\Z-Fold\\Dev\\Android",
+      "bin_rel": "platform-tools",
+      "check_cmd": "adb version"
+    },
+    {
+      "id": "vcpkg",
+      "name": "vcpkg C/C++ Package Manager",
+      "env_var": "VCPKG_ROOT",
+      "default_path": "D:\\Z-Fold\\Dev\\vcpkg",
+      "bin_rel": ".",
+      "check_cmd": "vcpkg version"
+    },
+    {
+      "id": "go",
+      "name": "Go Toolchain",
+      "env_var": "GOROOT",
+      "default_path": "D:\\Z-Fold\\Dev\\Go\\go",
+      "bin_rel": "bin",
+      "check_cmd": "go version"
+    },
+    {
+      "id": "java",
+      "name": "Java JDK",
+      "env_var": "JAVA_HOME",
+      "default_path": "D:\\Z-Fold\\Dev\\Java\\jdk-23",
+      "bin_rel": "bin",
+      "check_cmd": "java -version"
+    }
+  ]
+}
